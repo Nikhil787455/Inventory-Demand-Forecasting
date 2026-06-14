@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+env/
+venv/
+*.pyc
+data/
+*.h5
+*.pkl
+*.sqlite3
+.env
+/.DS_Store
+/.pytest_cache/
